@@ -1,0 +1,14 @@
+# Dados locais e saídas sensíveis
+dados/
+data/
+*.csv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.pt
+*.joblib
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
