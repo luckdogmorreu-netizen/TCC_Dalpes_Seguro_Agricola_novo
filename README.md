@@ -18,6 +18,7 @@ Este repositório começa pela análise exploratória e pela documentação das 
 ## Estrutura
 
 - notebooks/01_exploracao_pre_processamento_psr.ipynb: início da análise adaptada ao PSR.
+- [Notebook 10 — interpretabilidade do LocalGLMnet (Seção 4.4)](notebooks/10_interpretabilidade_localglmnet_secao_4_4.ipynb) ([abrir no Colab](https://colab.research.google.com/github/luckdogmorreu-netizen/TCC_Dalpes_Seguro_Agricola_novo/blob/main/notebooks/10_interpretabilidade_localglmnet_secao_4_4.ipynb)).
 - docs/: protocolo metodológico, dicionário de variáveis e decisões.
 - src/: funções reutilizáveis.
 - results/tables/ e results/figures/: somente agregados e figuras sem informação identificável.
